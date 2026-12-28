@@ -1,0 +1,23 @@
+
+Employee Attrition - Final Model Evaluation
+
+Dataset:
+- Total records: 1470
+- Training records: 1176
+- Testing records: 294
+
+Final Model:
+- Logistic Regression
+- Class Weight: Balanced
+
+Evaluation Results:
+- ROC-AUC: 0.8102
+- Precision: 0.3837
+- Recall: 0.7021
+- F1-Score: 0.4962
+- Accuracy: 0.7721
+
+Saved Outputs:
+- final_attrition_model.pkl
+- final_confusion_matrix.png
+- final_evaluation_results.csv
